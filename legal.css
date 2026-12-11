@@ -1,0 +1,140 @@
+/* Legal Layout */
+
+.legalContainer {
+    width: 100%;
+    max-width: 1000px;
+    flex: 1;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+/* Back Link */
+
+.backLink {
+    display: inline-block;
+    margin-bottom: 24px;
+    color: #222;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 150ms ease;
+}
+
+.backLink:hover {
+    color: #e53935;
+}
+
+/* Legal Card */
+
+.legalCard {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    overflow-wrap: anywhere;
+}
+
+.legalCard h1 {
+    color: #e53935;
+    font-size: clamp(1.6rem, 5vw, 2.5rem);
+    margin-bottom: 32px;
+    hyphens: auto;
+}
+
+.legalCard h2 {
+    color: #222;
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.legalCard section {
+    margin-bottom: 28px;
+}
+
+.legalCard section:last-child {
+    margin-bottom: 0;
+}
+
+.legalCard p {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.legalCard p + p {
+    margin-top: 12px;
+}
+
+.legalCard a {
+    color: #c62828;
+    text-decoration: underline;
+}
+
+.legalCard a:hover {
+    color: #222;
+}
+
+.legalCard ul {
+    padding-left: 24px;
+    margin: 12px 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.legalCard li {
+    margin-bottom: 8px;
+}
+
+/* Footer Links */
+
+.footerLinks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .legalContainer {
+        padding: 24px;
+    }
+
+    .legalCard {
+        padding: 24px;
+    }
+
+    .legalCard h2 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .legalContainer {
+        padding: 24px 16px;
+    }
+
+    .legalCard {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .legalCard h1 {
+        margin-bottom: 24px;
+    }
+
+    .legalCard section {
+        margin-bottom: 24px;
+    }
+
+    .footerLinks {
+        gap: 12px 16px;
+    }
+}
+
+@media (max-width: 320px) {
+    .legalCard {
+        padding: 16px;
+    }
+}
